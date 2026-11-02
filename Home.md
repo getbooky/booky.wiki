@@ -11,10 +11,10 @@ quick tour and the Docker one-liner. The wiki is the deeper reference:
 | Page | What's in it |
 | --- | --- |
 | [Getting Started](Getting-Started) | Install, first-run wizard, accounts, remote access |
-| [Libraries and Users](Libraries-and-Users) | Per-person libraries, hardlink imports, roles and visibility |
+| [Library, Tags and Users](Libraries-and-Users) | One library shared with tags, upgrading from libraries, roles and visibility |
 | [Metadata](Metadata) | Providers, identity matching, field locks, writing into files |
 | [Watched Lists](Watched-Lists) | Goodreads shelves, Hardcover lists, polling behavior |
 | [Search and Acquisition](Search-and-Acquisition) | Sources, ranking, quality profiles, release-day automation |
-| [Reading and Devices](Reading-and-Devices) | Built-in reader, OPDS feeds, KoReader plugin |
+| [Reading and Devices](Reading-and-Devices) | Built-in reader, OPDS catalog, KoReader plugin, Send to Kindle |
 | [Maintenance](Maintenance) | Backups, health, logs, manual import |
 | [Architecture](Architecture) | Stack, data model, background loops, security constraints |

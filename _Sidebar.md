@@ -3,7 +3,7 @@
 *Using Booky*
 
 - [Getting Started](Getting-Started)
-- [Libraries and Users](Libraries-and-Users)
+- [Library, Tags and Users](Libraries-and-Users)
 - [Metadata](Metadata)
 - [Watched Lists](Watched-Lists)
 - [Search and Acquisition](Search-and-Acquisition)
